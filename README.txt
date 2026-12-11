@@ -1,0 +1,1 @@
+Open index.html locally or upload all files and assets to your hosting public_html directory. Static website. Appointment enquiries by telephone. Map search uses the clinic address. Not deployed.
